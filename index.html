@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio Personal – Josué Humberto Hernández del Ángel</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">JHHA</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false"
+        aria-label="Toggle navigation" style="color:var(--accent)">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 fade-up">
+          <p class="section-label">Portafolio Personal</p>
+          <h1 class="hero-name">Josué<br /><span>Humberto</span><br />Hernández del Ángel</h1>
+          <p class="hero-subtitle">Estudiante · Desarrollo Web</p>
+          <div class="hero-badges d-flex flex-wrap gap-2 my-4">
+            <span class="badge">HTML5</span>
+            <span class="badge">CSS3</span>
+            <span class="badge">Bootstrap</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">Responsive Design</span>
+          </div>
+          <div class="d-flex flex-wrap gap-3 mt-2">
+            <a href="#projects" class="btn-gold">Ver Proyectos</a>
+            <a href="#contact" class="btn-outline-gold">Contacto</a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center fade-up" style="transition-delay:.2s">
+          <div class="photo-frame mx-auto">
+            <img src="img/foto.jpg" alt="Josué Humberto Hernández del Ángel" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-5 fade-up">
+          <p class="section-label">Quién soy</p>
+          <h2 class="section-title">Biografía</h2>
+          <div class="divider"></div>
+          <p style="color:rgba(232,226,217,.7);line-height:1.85;font-size:.95rem;">
+            Soy <strong style="color:#fff">Josué Humberto Hernández del Ángel</strong>, estudiante
+            apasionado por el desarrollo web y las tecnologías digitales. Me encuentro cursando mi
+            formación académica con enfoque en diseño y programación de interfaces, buscando
+            siempre crear experiencias de usuario atractivas y funcionales.
+          </p>
+          <p style="color:rgba(232,226,217,.7);line-height:1.85;font-size:.95rem;margin-top:1rem;">
+            Me interesa profundamente la intersección entre el diseño visual y la tecnología, y
+            aspiro a desarrollar proyectos que combinen creatividad con soluciones técnicas sólidas.
+            Soy una persona organizada, proactiva y siempre dispuesta a aprender.
+          </p>
+        </div>
+        <div class="col-lg-7 fade-up" style="transition-delay:.15s">
+          <div class="row g-4">
+            <div class="col-12">
+              <p class="section-label mb-2">Habilidades Técnicas</p>
+              <div>
+                <span class="skill-pill">HTML5 Semántico</span>
+                <span class="skill-pill">CSS3 / Flexbox / Grid</span>
+                <span class="skill-pill">Bootstrap 5</span>
+                <span class="skill-pill">JavaScript ES6+</span>
+                <span class="skill-pill">Diseño Responsive</span>
+                <span class="skill-pill">Git &amp; GitHub</span>
+                <span class="skill-pill">Figma (básico)</span>
+                <span class="skill-pill">VS Code</span>
+              </div>
+            </div>
+            <div class="col-12">
+              <p class="section-label mb-2">Habilidades Blandas</p>
+              <div>
+                <span class="skill-pill">Trabajo en equipo</span>
+                <span class="skill-pill">Resolución de problemas</span>
+                <span class="skill-pill">Comunicación efectiva</span>
+                <span class="skill-pill">Pensamiento crítico</span>
+                <span class="skill-pill">Autodidacta</span>
+                <span class="skill-pill">Gestión del tiempo</span>
+              </div>
+            </div>
+            <div class="col-12">
+              <p class="section-label mb-2">Intereses Profesionales</p>
+              <div>
+                <span class="skill-pill">Desarrollo Front-End</span>
+                <span class="skill-pill">UX / UI Design</span>
+                <span class="skill-pill">Accesibilidad Web</span>
+                <span class="skill-pill">Tecnología Educativa</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <p class="section-label">Mis trabajos</p>
+        <h2 class="section-title">Galería de Proyectos</h2>
+        <div class="divider mx-auto"></div>
+        <p style="color:rgba(232,226,217,.55);max-width:520px;margin:0 auto;font-size:.9rem;">
+          Prácticas y proyectos desarrollados a lo largo del curso, aplicando tecnologías web modernas.
+        </p>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-sm-6 col-lg-4 fade-up" style="transition-delay:.05s">
+          <div class="project-card">
+            <div class="project-card-img"><i class="bi bi-code-slash"></i></div>
+            <div class="project-card-body">
+              <h5>Práctica 1 – HTML Básico</h5>
+              <p>Estructura semántica de HTML5 y creación de páginas con etiquetas correctas.</p>
+              <div class="mb-3"><span class="tag">HTML5</span><span class="tag">Semántica</span></div>
+              <a href="#" class="btn-link-gold">Ver práctica <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 fade-up" style="transition-delay:.1s">
+          <div class="project-card">
+            <div class="project-card-img"><i class="bi bi-palette"></i></div>
+            <div class="project-card-body">
+              <h5>Práctica 2 – Estilos CSS</h5>
+              <p>Selectores, colores, tipografías y modelo de caja con CSS3.</p>
+              <div class="mb-3"><span class="tag">CSS3</span><span class="tag">Box Model</span></div>
+              <a href="#" class="btn-link-gold">Ver práctica <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 fade-up" style="transition-delay:.15s">
+          <div class="project-card">
+            <div class="project-card-img"><i class="bi bi-grid-3x3-gap"></i></div>
+            <div class="project-card-body">
+              <h5>Práctica 3 – Flexbox &amp; Grid</h5>
+              <p>Layouts modernos con CSS Flexbox y Grid para distribución de elementos.</p>
+              <div class="mb-3"><span class="tag">Flexbox</span><span class="tag">CSS Grid</span></div>
+              <a href="#" class="btn-link-gold">Ver práctica <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 fade-up" style="transition-delay:.2s">
+          <div class="project-card">
+            <div class="project-card-img"><i class="bi bi-phone"></i></div>
+            <div class="project-card-body">
+              <h5>Práctica 4 – Diseño Responsive</h5>
+              <p>Media queries y diseño adaptable para múltiples resoluciones de pantalla.</p>
+              <div class="mb-3"><span class="tag">Responsive</span><span class="tag">Media Queries</span></div>
+              <a href="#" class="btn-link-gold">Ver práctica <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 fade-up" style="transition-delay:.25s">
+          <div class="project-card">
+            <div class="project-card-img"><i class="bi bi-bootstrap"></i></div>
+            <div class="project-card-body">
+              <h5>Práctica 5 – Bootstrap</h5>
+              <p>Maquetación con Bootstrap: grid system, componentes y utilidades.</p>
+              <div class="mb-3"><span class="tag">Bootstrap </span><span class="tag">Componentes</span></div>
+              <a href="#" class="btn-link-gold">Ver práctica <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 fade-up" style="transition-delay:.3s">
+          <div class="project-card" style="border-color:rgba(200,169,110,.4)">
+            <div class="project-card-img" style="background:linear-gradient(135deg,#1e1a0a,#3a2a08);opacity:1">
+              <i class="bi bi-person-badge"></i>
+            </div>
+            <div class="project-card-body">
+              <h5>Práctica 6 – Portafolio Personal </h5>
+              <p>Este portafolio responsive desarrollado con Bootstrap. ¡Estás viéndolo ahora!</p>
+              <div class="mb-3"><span class="tag">Bootstrap</span><span class="tag">Responsive</span><span class="tag">Portfolio</span></div>
+              <a href="#" class="btn-link-gold">Estás aquí <i class="bi bi-check2-circle"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7 text-center fade-up">
+          <p class="section-label">¿Hablamos?</p>
+          <h2 class="section-title">Contacto</h2>
+          <div class="divider mx-auto"></div>
+          <p style="color:rgba(232,226,217,.55);font-size:.9rem;margin-bottom:2.5rem;">
+            No dudes en ponerte en contacto conmigo para colaboraciones, proyectos o cualquier consulta.
+          </p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-6 fade-up" style="transition-delay:.1s">
+          <div class="contact-line">
+            <i class="bi bi-envelope-fill"></i>
+            <span>223s0179@itsta.edu.mx</span>
+          </div>
+          <div class="contact-line">
+            <i class="bi bi-telephone-fill"></i>
+            <span>+52 81 3248 5176</span>
+          </div>
+          <div class="contact-line">
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>México</span>
+          </div>
+          <div class="contact-line" style="border:none">
+            <i class="bi bi-github"></i>
+            <a href="https://github.com/" target="_blank"
+              style="color:var(--text);text-decoration:none;transition:color .25s"
+              onmouseover="this.style.color='var(--accent)'"
+              onmouseout="this.style.color='var(--text)'">
+              github.com/josueh2004
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 <span>Josué Humberto Hernández del Ángel</span> · Todos los derechos reservados.</p>
+      <p style="margin-top:.4rem">Desarrollado con <span>♥</span> usando Bootstrap </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
